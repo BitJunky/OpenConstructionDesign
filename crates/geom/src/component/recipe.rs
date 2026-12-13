@@ -129,7 +129,7 @@ pub(super) fn quoted(s: &str) -> Result<(String, &str), String> {
 }
 
 fn num(s: &str, what: &str) -> Result<f64, String> {
-    match s.parse::<f64>() {
+    match s.parse::<f64>() { // num-lint: .ddcf family text is written with a point decimal
         Ok(v) if v.is_finite() && v > 0.0 => Ok(v),
         _ => Err(format!("{what} must be a number above 0, not '{s}'")),
     }
