@@ -3,6 +3,32 @@
 What changed in each release, newest first. Downloads and the notes of every release:
 [GitHub releases](https://github.com/datadrivenconstruction/OpenConstructionDesign/releases).
 
+## 2.0.1 (2026-12-13)
+
+### Languages
+- Full translations for every interface language.
+
+### Doors and windows
+- Door and window types from the library, written to IFC as IfcDoorType and IfcWindowType; the AI keeps the library type when it places doors and windows.
+
+### Norms
+- Norm values not yet checked against their source say so in the HVAC values window and in the AI's norm answers.
+
+### AI
+- Steel connections: realistic connection checks, eave end plate bolts under the bolt lines, column-top seats found level-wide.
+- Library types for doors and windows, and a change of type by its name.
+- Wall side (external or interior) reads the same in every query.
+
+### Import and export
+- IFC property sets with many parameters export and import much faster.
+
+### Issues
+- Issues have a due date, an assignee and a status, with undo, filters and sorting.
+
+### Fixes
+- The ERP merge offer is queued for the model it was made for.
+- Several timing-sensitive tests made stable.
+
 ## 2.0.0 (2026-12-12)
 
 Version 2.0 brings a whole project from one description, an AI that can use every editor command, a two-way ERP link and a new start screen. Projects made with 1.x open as before.

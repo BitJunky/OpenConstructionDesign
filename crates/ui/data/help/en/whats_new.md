@@ -1,5 +1,10 @@
 # What's new
 
+## 2.0.1
+- Full translations for every interface language.
+- Door and window types from the library, also in IFC (IfcDoorType, IfcWindowType); unchecked norm values are marked.
+- Issues with due date, assignee and status; faster IFC property sets; AI and stability fixes.
+
 ## 2.0.0
 - AI: a whole house from one description with a room program per storey: rooms, storeys, stairs, slabs and roof; a series of variants, planned and scored; house checks on the plan card before Apply.
 - AI: every editor command is reachable through the same commands as the tools, among them groups, phases, tags and numbering, find and replace, dormers, leader notes and dimension chains; choose how often the AI asks first (Just do it, Balanced, Ask me).

@@ -1,5 +1,10 @@
 # Novedades
 
+## 2.0.1
+- Traducciones completas para todos los idiomas de la interfaz.
+- Tipos de puertas y ventanas de la biblioteca, también en IFC (IfcDoorType, IfcWindowType); los valores de normas sin verificar se marcan.
+- Incidencias con fecha límite, responsable y estado; conjuntos de propiedades IFC más rápidos; correcciones de IA y estabilidad.
+
 ## 2.0.0
 - IA: una casa completa a partir de una descripción con un programa de espacios por planta: habitaciones, plantas, escaleras, forjados y cubierta; una serie de variantes, planificadas y puntuadas; comprobaciones de la casa en la tarjeta del plan antes de Aplicar.
 - IA: todos los comandos del editor están disponibles con los mismos comandos que las herramientas, entre ellos grupos, fases, etiquetas y numeración, buscar y reemplazar, buhardillas, notas con directriz y cadenas de cotas; elija con qué frecuencia pregunta primero la IA (Hazlo ya, Equilibrado, Pregúntame).
