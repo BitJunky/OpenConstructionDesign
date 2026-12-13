@@ -321,7 +321,7 @@ pub fn recipes(def: &str) -> Vec<Recipe> {
             "norm" => {
                 let w: Vec<&str> = rest.split_whitespace().collect();
                 for pair in w.windows(2) {
-                    let v = pair[1].replace(',', ".").parse::<f64>().ok();
+                    let v = ddc_model::parse_stored(pair[1]);
                     match pair[0] {
                         "labour" => r.labour_h = v.or(r.labour_h),
                         "machine" => r.machine_h = v.or(r.machine_h),
