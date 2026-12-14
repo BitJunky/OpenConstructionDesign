@@ -1,5 +1,10 @@
 # Neuigkeiten
 
+## 2.0.2
+- Neues Menüband: Bereiche nach Ziel benannt, große Schaltflächen, Schnellzugriffsleiste mit Pins, Typvorschauen in den Wand-, Tür- und Fenstermenüs; für Arabisch gespiegelt.
+- Drei Symbolstile: Linien, Voll und Klassisch, wählbar im Einstieg und in den Einstellungen.
+- 58 neue Bibliotheksfamilien mit Rezepten und Bibliothekskarte; KI-Anbietervorlagen und API 2026-10-21.
+
 ## 2.0.1
 - Vollständige Übersetzungen für alle Sprachen der Oberfläche.
 - Tür- und Fenstertypen aus der Bibliothek, auch in IFC (IfcDoorType, IfcWindowType); ungeprüfte Normwerte sind gekennzeichnet.

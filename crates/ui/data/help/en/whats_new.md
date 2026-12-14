@@ -1,5 +1,10 @@
 # What's new
 
+## 2.0.2
+- New ribbon: panels named by goal, large buttons, a quick access toolbar with pins, type previews in the Wall, Door and Window carets; mirrored for Arabic.
+- Three icon styles: Lines, Solid and Classic, chosen in onboarding and in settings.
+- 58 new library families with recipes and a library card; AI provider presets and API 2026-10-21.
+
 ## 2.0.1
 - Full translations for every interface language.
 - Door and window types from the library, also in IFC (IfcDoorType, IfcWindowType); unchecked norm values are marked.

@@ -3,6 +3,36 @@
 What changed in each release, newest first. Downloads and the notes of every release:
 [GitHub releases](https://github.com/datadrivenconstruction/OpenConstructionDesign/releases).
 
+## 2.0.2 (2026-12-14)
+
+### Ribbon
+- The new ribbon R: panels named by the goal of the work, large buttons with 32 px icons, one AI entry point.
+- Quick access toolbar with pins you choose.
+- Type previews in the Wall, Door and Window carets.
+- Options bar presets and view settings when no tool is active.
+- Mirrored for Arabic, with all texts in 37 locales.
+
+### Icons
+- Three icon styles: Lines, Solid and Classic. Pick one in onboarding or in settings.
+- Commands for the three choices, also for the AI and scripts.
+
+### Library
+- 58 new families: openings, kitchen, lighting, steel, ceilings, roof lights, stairs, railings, coverings and sanitary.
+- Library files in ddcf 3 carry recipes, licence and provenance.
+- A detail card in the library window with Simple and Advanced modes.
+- Strip footing and raft types, also in IFC.
+
+### AI
+- Messages API version 2026-10-21.
+- Named provider presets in the add menu of the AI settings, refreshed from the providers' docs.
+- Variants of a house with a fixed width and depth stay distinct.
+
+### Import and export
+- XLSX export makes one IFC pass for the GlobalId columns of a book.
+
+### Fixes
+- The macOS app is signed ad hoc, so Gatekeeper offers Open Anyway.
+
 ## 2.0.1 (2026-12-13)
 
 ### Languages

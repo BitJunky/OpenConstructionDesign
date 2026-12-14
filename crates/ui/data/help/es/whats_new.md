@@ -1,5 +1,10 @@
 # Novedades
 
+## 2.0.2
+- Nueva cinta: paneles con nombre según el objetivo, botones grandes, barra de acceso rápido con fijados, vistas previas de tipos en los menús de muro, puerta y ventana; reflejada para árabe.
+- Tres estilos de iconos: Líneas, Sólido y Clásico, a elegir en la bienvenida y en los ajustes.
+- 58 familias nuevas en la biblioteca con recetas y ficha de biblioteca; ajustes predefinidos de proveedores de IA y API 2026-10-21.
+
 ## 2.0.1
 - Traducciones completas para todos los idiomas de la interfaz.
 - Tipos de puertas y ventanas de la biblioteca, también en IFC (IfcDoorType, IfcWindowType); los valores de normas sin verificar se marcan.
