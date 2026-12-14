@@ -1,15 +1,15 @@
 {
   "schema": "ddc-web-release/1",
-  "version": "2.0.1-web.1",
-  "tag": "v2.0.1-web.1",
+  "version": "2.0.2-web.1",
+  "tag": "v2.0.2-web.1",
   "bridge": [
     1
   ],
   "zip": {
-    "url": "https://github.com/datadrivenconstruction/OpenConstructionDesign/releases/download/v2.0.1-web.1/OpenConstructionDesign-v2.0.1-web.1-web.zip",
-    "bytes": 119744136,
-    "sha256": "a931ca74dd4ae783c18753bc8e568b9b6034c46377365b0f44d8cb7c1cfcbf61"
+    "url": "https://github.com/datadrivenconstruction/OpenConstructionDesign/releases/download/v2.0.2-web.1/OpenConstructionDesign-v2.0.2-web.1-web.zip",
+    "bytes": 120577307,
+    "sha256": "d03be2fdfb217441e131918e9de42ad6e54203d1d7bda3e5b7db074e994eca80"
   },
-  "signature_url": "https://github.com/datadrivenconstruction/OpenConstructionDesign/releases/download/v2.0.1-web.1/OpenConstructionDesign-v2.0.1-web.1-web.zip.minisig",
-  "published_at": "2026-12-13T10:13:57Z"
+  "signature_url": "https://github.com/datadrivenconstruction/OpenConstructionDesign/releases/download/v2.0.2-web.1/OpenConstructionDesign-v2.0.2-web.1-web.zip.minisig",
+  "published_at": "2026-12-14T17:42:15Z"
 }
