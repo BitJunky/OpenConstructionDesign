@@ -2,5 +2,9 @@
  "ribbon.split_tip": "Variants",
  "ribbon.pin": "Add to quick access toolbar",
  "ribbon.unpin": "Remove from quick access toolbar",
- "ribbon.pin_full": "The quick access toolbar is full ({max} commands). Remove one first."
+ "ribbon.pin_full": "The quick access toolbar is full ({max} commands). Remove one first.",
+ "ribbon.types.wall": "Wall types",
+ "ribbon.types.door": "Door types",
+ "ribbon.types.window": "Window types",
+ "ribbon.types.none": "No types in this project yet"
 }

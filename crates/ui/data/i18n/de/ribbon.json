@@ -2,5 +2,9 @@
  "ribbon.split_tip": "Varianten",
  "ribbon.pin": "Zur Schnellzugriffsleiste hinzufügen",
  "ribbon.unpin": "Aus der Schnellzugriffsleiste entfernen",
- "ribbon.pin_full": "Die Schnellzugriffsleiste ist voll ({max} Befehle). Zuerst einen entfernen."
+ "ribbon.pin_full": "Die Schnellzugriffsleiste ist voll ({max} Befehle). Zuerst einen entfernen.",
+ "ribbon.types.wall": "Wandtypen",
+ "ribbon.types.door": "Türtypen",
+ "ribbon.types.window": "Fenstertypen",
+ "ribbon.types.none": "In diesem Projekt gibt es noch keine Typen"
 }

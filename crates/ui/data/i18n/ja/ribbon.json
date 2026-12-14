@@ -2,5 +2,9 @@
  "ribbon.split_tip": "バリアント",
  "ribbon.pin": "クイックアクセスツールバーに追加",
  "ribbon.unpin": "クイックアクセスツールバーから削除",
- "ribbon.pin_full": "クイックアクセスツールバーがいっぱいです（{max} 個）。先に 1 つ削除してください。"
+ "ribbon.pin_full": "クイックアクセスツールバーがいっぱいです（{max} 個）。先に 1 つ削除してください。",
+ "ribbon.types.wall": "壁のタイプ",
+ "ribbon.types.door": "ドアのタイプ",
+ "ribbon.types.window": "窓のタイプ",
+ "ribbon.types.none": "このプロジェクトにはまだタイプがありません"
 }

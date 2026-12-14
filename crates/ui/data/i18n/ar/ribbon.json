@@ -2,5 +2,9 @@
  "ribbon.split_tip": "المتغيرات",
  "ribbon.pin": "إضافة إلى شريط الوصول السريع",
  "ribbon.unpin": "إزالة من شريط الوصول السريع",
- "ribbon.pin_full": "شريط الوصول السريع ممتلئ ({max} أوامر). أزل أمرًا أولًا."
+ "ribbon.pin_full": "شريط الوصول السريع ممتلئ ({max} أوامر). أزل أمرًا أولًا.",
+ "ribbon.types.wall": "أنواع الجدران",
+ "ribbon.types.door": "أنواع الأبواب",
+ "ribbon.types.window": "أنواع النوافذ",
+ "ribbon.types.none": "لا توجد أنواع في هذا المشروع بعد"
 }
