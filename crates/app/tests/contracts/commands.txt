@@ -575,6 +575,9 @@ ui.icons.color | P | - | 0 | once | run |
 ui.icons.hierarchical | P | - | 0 | once | run |
 ui.icons.isometric | P | - | 0 | once | run |
 ui.icons.monoline | P | - | 0 | once | run |
+ui.icons.lines | P | - | 0 | once | run |
+ui.icons.solid | P | - | 0 | once | run |
+ui.icons.classic | P | - | 0 | once | run |
 ui.ribbon.full | P | - | ? | ? | todo |
 ui.ribbon.tabs | P | - | ? | ? | todo |
 ui.ribbon.toolbar | P | - | ? | ? | todo |
