@@ -464,7 +464,7 @@ file.open_kept | P A | - | ? | ? | todo |
 ui.pane.next | P A | - | ? | ? | todo |
 ui.pane.prev | P A | - | ? | ? | todo |
 mgr.autosave_show | P A | - | ? | ? | todo |
-ai.home | P R T | - | ? | ? | todo |
+ai.home | P T | - | ? | ? | todo |
 data.export_ifc4 | P C | - | ? | ? | skip | opens a dialog needing input
 data.export_ifc4x3 | P C | - | ? | ? | skip | opens a dialog needing input
 data.export_ifc2x3 | P C | - | ? | ? | skip | opens a dialog needing input
