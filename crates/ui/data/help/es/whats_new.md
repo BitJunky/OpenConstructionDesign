@@ -1,5 +1,10 @@
 # Novedades
 
+## 2.0.3
+- Iconos nuevos: insignias para + y x, más y cerrar centrados, un clip para adjuntos de IA; cambia la familia de un componente o una puerta.
+- Peso del muro por capas, edición del contorno de la cubierta, cubierta plana con pendiente 0; la ficha de biblioteca muestra nivel de detalle, acabados y familias similares.
+- IA: notas clave y zonas, las aberturas replanificadas conservan su tipo, list_types pagina, correcciones de grupos; autor en PDF, aviso IFC para recintos abiertos, signos vocálicos árabes; generador: baño de al menos 1,7 m, marcas de sótano B-D01 y más correcciones.
+
 ## 2.0.2
 - Nueva cinta: paneles con nombre según el objetivo, botones grandes, barra de acceso rápido con fijados, vistas previas de tipos en los menús de muro, puerta y ventana; reflejada para árabe.
 - Tres estilos de iconos: Líneas, Sólido y Clásico, a elegir en la bienvenida y en los ajustes.

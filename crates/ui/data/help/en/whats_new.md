@@ -1,5 +1,10 @@
 # What's new
 
+## 2.0.3
+- New icons: badges for + and x, centred plus and close, a paper clip for AI attachments; swap the family of a component or door.
+- Wall weight by layers, roof footprint editing, a flat roof at slope 0; the library card shows detail level, finishes and similar families.
+- AI: keynotes and zones, replanned openings keep their type, list_types pages, group fixes; PDF author, IFC warning for unenclosed rooms, Arabic vowel marks; generator: bathroom at least 1.7 m, basement marks B-D01 and more fixes.
+
 ## 2.0.2
 - New ribbon: panels named by goal, large buttons, a quick access toolbar with pins, type previews in the Wall, Door and Window carets; mirrored for Arabic.
 - Three icon styles: Lines, Solid and Classic, chosen in onboarding and in settings.

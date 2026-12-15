@@ -1,5 +1,10 @@
 # Neuigkeiten
 
+## 2.0.3
+- Neue Symbole: Abzeichen für + und x, zentriertes Plus und Schließen, Büroklammer für KI-Anhänge; Familie eines Bauteils oder einer Tür tauschen.
+- Wandgewicht nach Schichten, Dachumriss bearbeiten, Flachdach bei Neigung 0; die Bibliothekskarte zeigt Detailgrad, Oberflächen und ähnliche Familien.
+- KI: Schlüsselnotizen und Zonen, neu geplante Öffnungen behalten ihren Typ, list_types blättert, Gruppenkorrekturen; PDF-Autor, IFC-Warnung für offene Räume, arabische Vokalzeichen; Generator: Bad mindestens 1,7 m, Kellermarken B-D01 und weitere Korrekturen.
+
 ## 2.0.2
 - Neues Menüband: Bereiche nach Ziel benannt, große Schaltflächen, Schnellzugriffsleiste mit Pins, Typvorschauen in den Wand-, Tür- und Fenstermenüs; für Arabisch gespiegelt.
 - Drei Symbolstile: Linien, Voll und Klassisch, wählbar im Einstieg und in den Einstellungen.

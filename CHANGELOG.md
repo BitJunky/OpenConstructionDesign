@@ -3,6 +3,38 @@
 What changed in each release, newest first. Downloads and the notes of every release:
 [GitHub releases](https://github.com/datadrivenconstruction/OpenConstructionDesign/releases).
 
+## 2.0.3 (2026-12-15)
+
+### Icons
+- Badge discs for the + and x modifiers, centred plus and close icons, a paper clip for AI attachments.
+
+### Modelling
+- Replace the family of a component or door, not only its type.
+- Wall weight by layers: in properties, in the wall schedule and in AI quantities.
+- Edit the footprint of an existing roof with its own slopes and overhangs.
+- A roof of slope 0 is flat.
+
+### Library
+- The library card shows the detail level, finish colours, files and similar families.
+
+### AI
+- AI tools for keynotes, zones and the build state.
+- A replanned door or window keeps its library type.
+- list_types pages long lists.
+- Group drafts compare by content; a model name inside a group is masked.
+
+### Generator
+- A bathroom is at least 1.7 m wide.
+- Basements have their own mark series (B-D01); core stairs leave by a protected passage, also over basements.
+- Floor plates: a room the stair passage cuts in two becomes two rooms; nested stores are left out.
+- Fire sprinkler trunks stay clear of main joints; the lawn grid starts at the hedge line.
+- Lattice towers keep automatic joints off; lift keys are counted per building.
+
+### Import and export
+- PDF sets carry the project author and issue date.
+- IFC export warns about a room that is not enclosed or lies outside every wall.
+- Arabic vowel marks are drawn on their own letter, in the UI and in PDF.
+
 ## 2.0.2 (2026-12-14)
 
 ### Ribbon
