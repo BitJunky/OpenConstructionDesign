@@ -1114,7 +1114,7 @@ fn roof_form_words(t: &str) -> Result<(Preset, (f64, Option<f64>, f64)), Error> 
     let mut w = t.split(|c: char| c.is_whitespace() || c == ',').filter(|x| !x.is_empty());
     let p = word(w.next().unwrap_or(""), &Preset::ALL, Preset::name)?;
     let nums: Vec<f64> = w
-        .map(|x| x.parse::<f64>().ok().filter(|v| v.is_finite()))
+        .map(ddc_model::num_text::parse_invariant)
         .collect::<Option<_>>()
         .ok_or_else(|| Error::Invalid(format!("'{}': numbers after the form are slope, upper slope, break height", t.trim())))?;
     let (mut slope, mut upper, mut brk) = roof_form_args(p);
