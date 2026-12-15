@@ -168,17 +168,19 @@ pub fn reorder_line(line: &str, base_rtl: bool) -> String {
                 out.extend(seg.chars().filter(|c| !matches!(*c, LRI | PDI)));
                 continue;
             }
-            // reverse clusters, not code points: a mark must stay after its base letter
-            let mut clusters: Vec<String> = Vec::new();
+            // reverse clusters, not code points. A mark has no width and is drawn where the pen
+            // stands, so it goes before its base letter: after it, it would land on the next letter.
+            let mut clusters: Vec<(char, String)> = Vec::new();
             for c in seg.chars() {
                 match clusters.last_mut() {
                     _ if matches!(c, LRI | PDI) => {}
-                    Some(last) if is_mark(c) => last.push(c),
-                    _ => clusters.push(mirror(c).to_string()),
+                    Some(last) if is_mark(c) => last.1.push(c),
+                    _ => clusters.push((mirror(c), String::new())),
                 }
             }
-            for cl in clusters.iter().rev() {
-                out.push_str(cl);
+            for (base, marks) in clusters.iter().rev() {
+                out.push_str(marks);
+                out.push(*base);
             }
         }
     }
