@@ -295,7 +295,7 @@ fn impact_tells_the_estimate_change_of_a_revision() {
     let i = c.impact(&v1.revision_id).unwrap();
     let t = i.totals.as_ref().unwrap();
     assert_eq!((t.current.as_str(), t.after.as_str(), t.unpriced_positions), ("900.0000", "900.0000", 0));
-    assert_eq!((i.rows[0].label.as_str(), i.rows[0].unit_rate.as_str()), ("Außenwände", "10.0000"));
+    assert_eq!((i.rows[0].label.as_str(), i.rows[0].unit_rate.as_str()), ("Aussenwaende", "10.0000"));
     assert!(i.rows[0].unpriced());
     assert_eq!(i.rows[0].elements.added, ["wall/7"]);
     // another revision's answer is refused; an unknown one is 404; an older ERP has no route

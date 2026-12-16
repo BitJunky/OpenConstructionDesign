@@ -7,7 +7,7 @@
 
 use std::collections::HashMap;
 use std::sync::{Arc, Mutex};
-use std::time::SystemTime;
+use web_time::SystemTime;
 
 use ddc_geom::component::recipe::{ResKind, Status};
 use ddc_geom::component::{expr, Family, Value};

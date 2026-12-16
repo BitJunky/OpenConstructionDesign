@@ -43,7 +43,7 @@ pub enum Cost {
 
 /// A decimal the ERP wrote; 0 when it is not one.
 pub fn dec(s: &str) -> f64 {
-    s.trim().parse::<f64>().ok().filter(|v| v.is_finite()).unwrap_or(0.0)
+    ddc_model::num_text::parse_invariant(s).unwrap_or(0.0)
 }
 
 fn link_json(model: &Path) -> Option<serde_json::Value> {
