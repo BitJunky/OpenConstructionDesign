@@ -68,7 +68,7 @@ pub fn load_prices() -> Arc<Prices> {
     let Some(path) = crate::complib::user_dir().map(|d| d.join("prices.csv")) else {
         return Arc::default();
     };
-    let stamp = std::fs::metadata(&path).and_then(|m| m.modified()).ok();
+    let stamp = std::fs::metadata(&path).and_then(|m| ddc_model::wtime::modified(&m)).ok();
     let mut g = CACHE.lock().unwrap_or_else(|e| e.into_inner());
     if let Some((p, s, v)) = g.as_ref() {
         if *p == path && *s == stamp {
