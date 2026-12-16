@@ -151,7 +151,7 @@ mod time_box_tests {
     fn a_step_past_its_time_is_cancelled_and_says_so() {
         let tok = ddc_geom::cancel::Token::new();
         let b = time_box(&tok, Duration::from_millis(20)).expect("a thread");
-        let t0 = std::time::Instant::now();
+        let t0 = web_time::Instant::now();
         while !tok.is_cancelled() && t0.elapsed() < Duration::from_secs(10) {
             std::thread::sleep(Duration::from_millis(5));
         }
