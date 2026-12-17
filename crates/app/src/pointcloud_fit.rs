@@ -412,7 +412,7 @@ mod tests {
 
     /// Polls like the UI does, frame after frame, until the job's result is there.
     fn wait<T>(mut f: impl FnMut() -> Option<T>) -> T {
-        let t = std::time::Instant::now();
+        let t = web_time::Instant::now();
         loop {
             if let Some(v) = f() {
                 return v;

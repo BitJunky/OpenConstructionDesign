@@ -25,6 +25,7 @@ pub(super) fn read(data: &[u8], pts: bool, prog: &mut dyn Progress) -> Result<Cl
             .split(|c: char| c == ',' || c == ';' || c.is_whitespace())
             .filter(|f| !f.is_empty())
         {
+            // num-lint: scan file text, invariant form
             match f.parse::<f64>() {
                 Ok(v) => vals.push(v),
                 Err(_) => {
