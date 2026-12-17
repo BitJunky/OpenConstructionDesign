@@ -11185,7 +11185,7 @@
           }
         ]
       },
-      "summary": "Referenced point clouds (laser scans): index, file, points, visibility, placement, color; floor and ceiling heights found in them, to place levels at; whether the plan shows a slice. RCP/RCS cannot be read: the person exports E57 from ReCap.",
+      "summary": "Point clouds (laser scans): index, file, points, visibility, placement, color; floor and ceiling heights found in them; plan slice state. RCP/RCS: export E57.",
       "surface": "all",
       "text": "api.cmd.pointcloud_list",
       "version": 1
@@ -11286,7 +11286,7 @@
           }
         ]
       },
-      "summary": "Move, rotate or recolor one point cloud: offset X, Y, Z in metres added to its file coordinates, rotation about Z in degrees before the offset, color mode. The model is not changed.",
+      "summary": "Move, rotate or recolor one point cloud. The model is not changed.",
       "surface": "all",
       "text": "api.cmd.pointcloud_place",
       "version": 1
@@ -11517,7 +11517,7 @@
           }
         ]
       },
-      "summary": "How far the visible scan is from model elements (the target, else every element): points measured, share within the tolerance, mean, median, 95th percentile and largest distance in mm; colors the cloud green to red by distance in 3D unless color is false. The model is not changed.",
+      "summary": "How far the visible scan is from model elements (the target, else every element): points measured, share within tolerance, mean, median, p95, max in mm; colors the cloud by distance in 3D unless color is false. The model is not changed.",
       "surface": "all",
       "text": "api.cmd.pointcloud_deviation",
       "version": 1
